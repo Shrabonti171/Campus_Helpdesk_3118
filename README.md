@@ -24,3 +24,16 @@ The system will include the following proposed features to make departmental man
 
 3. **Online Notice and Announcement System:** The system will allow department administrators and instructors to publish important notices, exam updates, class schedules, and other departmental announcements for students.
 
+## 2. _Elements of the System_
+<p>
+The system consists of the following main elements (modules):
+
+### 01. Student Enrollment
+Stores student admission information, including admission ID, admission date, academic session and enrollment status.
+
+### 02. Student Information
+Maintains students' personal information, such as student ID, name, contact details, email, address and academic session.
+
+### 03. Course Enrollment
+Manages students' registration and enrollment in different courses for each semester.
+
