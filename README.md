@@ -1,6 +1,6 @@
 <div align="center">
 
-# _ECE Department Management System_
+# _Campus Helpdesk System_
 
 <h1 align="center">
   <span style="color:#00008B;">Software Engineering Project</span>
